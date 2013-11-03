@@ -9,3 +9,5 @@ The source code of the iOS app, which is not open source, can be made available 
 The source code of the Android app, which is open source, is available at https://github.com/Librelio/android 
 
 [[FAQ]]
+
+https://raw.github.com/libreliodev/windows8/master/LibrelioApplication/LibrelioMagazine/CustomizationAssets/StoreLogo.scale-140.png

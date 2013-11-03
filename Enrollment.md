@@ -1,0 +1,1 @@
+Instructions are provided on the [Windows dev center site](http://msdn.microsoft.com/en-us/library/windows/apps/hh868184.aspx#purchase). The cost is $99/year for a company. [Registration link](https://appdev.microsoft.com/StorePortals/en-us/Account/Signup/SelectAccountType?wa=wsignin1.0). 
