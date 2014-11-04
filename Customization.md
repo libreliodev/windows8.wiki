@@ -34,7 +34,7 @@ The splash screen appears briefly when the app is launched. Unlike on iOS or And
 More detailed specifications are available on the [Windows Store dev center](http://msdn.microsoft.com/en-us/library/windows/apps/xaml/Hh973049(v=win.10).aspx).
 
  
- ### Grid background
+### Grid background
 
 As specified on the [Dev Center](http://msdn.microsoft.com/en-us/library/windows/apps/hh780612.aspx), the background image should be provided in as least in 1366x768 px, plus other recommended sizes:
 
