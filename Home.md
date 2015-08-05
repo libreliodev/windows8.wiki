@@ -3,8 +3,6 @@ The Librelio platform provides a simple solution to publish your app on the App 
 ## Examples 
 Here are some examples of apps powered by Librelio:
 * [Wind](http://apps.microsoft.com/windows/app/wind-magazine/c037af74-f4b7-4bb8-9973-2648cbd55fbe)
-* [Pure Green](http://apps.microsoft.com/windows/fr-fr/app/pure-green/86f49405-b7a8-414c-b7b3-2c080eba8e2a)
-* [Horizons Monde](http://apps.microsoft.com/windows/fr-fr/app/horizons-monde/3a2e62be-aca9-4e00-bc44-8b3a5592d3f6)
 * [Grands Reportages](http://apps.microsoft.com/windows/fr-fr/app/grands-reportages/155b5197-fc89-4d11-9f2d-a3668c1af07b)
 * [Wider](http://apps.microsoft.com/windows/en-us/app/wider-magazine/9a14ace3-6b75-41c6-9428-1bce4d223659)
 * [Vertical](http://apps.microsoft.com/windows/en-us/app/vertical-francais/4db1473c-7952-4cac-9856-dfdff479015e)
