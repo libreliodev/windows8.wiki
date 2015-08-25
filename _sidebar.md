@@ -1,7 +1,9 @@
 * [Home](https://github.com/libreliodev/windows8/wiki)
-* [Enrollment](https://github.com/libreliodev/windows8/wiki/Enrollment)
-* [Customization](https://github.com/libreliodev/windows8/wiki/Customization)
-* [Building](https://github.com/libreliodev/windows8/wiki/Building)
-* [Submission](https://github.com/libreliodev/windows8/wiki/Submission)
-* [Enhancement](https://github.com/libreliodev/windows8/wiki/Enhancement)
-* [Upload](https://github.com/libreliodev/windows8/wiki/Upload)
+* Deployment
+ * [Enrollment](https://github.com/libreliodev/windows8/wiki/Enrollment)
+ * [Customization](https://github.com/libreliodev/windows8/wiki/Customization)
+ * [Building](https://github.com/libreliodev/windows8/wiki/Building)
+ * [Submission](https://github.com/libreliodev/windows8/wiki/Submission)
+* Management
+ * [Enhancement](https://github.com/libreliodev/windows8/wiki/Enhancement)
+ * [Upload](https://github.com/libreliodev/windows8/wiki/Upload)
